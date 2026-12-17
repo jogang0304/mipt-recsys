@@ -1,0 +1,47 @@
+# Задание и данные пользователя
+/task.md
+zen_dataset/
+zen_dataset.tar.gz
+user_ratings
+user_ratings.gz
+user_ratings.csv
+user_ratings.csv.gz
+item_meta
+item_meta.gz
+item_meta.csv
+item_meta.csv.gz
+item_counts.csv
+item_counts.csv.gz
+
+# Окружение и кеши
+.venv/
+.venv312/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Локальные артефакты и веса
+artifacts/
+checkpoints/
+weights/
+*.pkl
+*.pkl.gz
+*.pickle
+*.pickle.gz
+*.joblib
+*.joblib.gz
+*.pt
+*.pth
+*.ckpt
+*.ckpt.*
+*.cbm
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+*.bin
+*.npy
+*.npz
